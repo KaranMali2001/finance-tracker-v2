@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "^2.1.2",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "expo": "~55.0.4",
     "expo-build-properties": "^55.0.11-canary-20260327-0789fbc",
     "expo-camera": "~16.1.6",
@@ -24,5 +24,17 @@
     "@types/react": "~19.2.2",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "cross-spawn": "^7.1.1",
+    "shell-quote": "^1.9.0",
+    "form-data": "^4.0.6",
+    "node-forge": "^1.4.1",
+    "@xmldom/xmldom": "^0.8.15",
+    "compression": "^1.8.2",
+    "nanoid": "^3.3.18",
+    "postcss": "^8.5.18",
+    "source-map-js": "^1.2.2",
+    "browserslist": "^4.28.7"
+  }
 }
